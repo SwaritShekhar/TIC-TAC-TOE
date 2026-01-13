@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+  <div class="glass">
+    <h1>Tic Tac Toe</h1>
+    <p>Choose your fate</p>
+
+    <button onclick="startGame('pvp')">Player vs Player</button>
+    <button onclick="startGame('ai')">Player vs AI</button>
+    <button onclick="startGame('online')">Online Multiplayer</button>
+  </div>
+
+<script>
+function startGame(mode){
+  localStorage.setItem("mode", mode);
+  window.location.href = "game.html";
+}
+</script>
+
+</body>
+</html>
